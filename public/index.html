@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftLink | Premium URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Swift<span>Link</span></h1>
+            <p>The premium way to shorten and track your links.</p>
+        </header>
+
+        <main class="main-card">
+            <div class="input-wrapper">
+                <input type="url" id="longUrl" placeholder="https://your-long-link.com/..." autocomplete="off">
+                <button id="shortenBtn" class="btn-primary">Shorten Now</button>
+            </div>
+
+            <div id="errorArea" class="error-msg hidden"></div>
+
+            <div id="resultArea" class="result-section hidden">
+                <div class="short-url-box">
+                    <input type="text" id="shortUrl" readonly>
+                    <button id="copyBtn" class="copy-btn">Copy</button>
+                </div>
+                <div class="stats-bar">
+                    <span class="click-badge" id="clickCount">0 Clicks</span>
+                    <span id="refreshStats" style="cursor:pointer; text-decoration:underline;">Refresh Stats</span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 SwiftLink. Powered by C++ & Crow.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
